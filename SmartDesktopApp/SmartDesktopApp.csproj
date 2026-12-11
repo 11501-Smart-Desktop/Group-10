@@ -54,9 +54,12 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Features\Group10\IDataHandler.cs" />
+    <Compile Include="Features\Group10\QuizSession.cs" />
     <Compile Include="Features\Group10\UC_Group10.cs">
       <SubType>UserControl</SubType>
     </Compile>
+    <Compile Include="Features\Group10\VocabularyItem.cs" />
     <Compile Include="Features\Group2\UC_Group2.cs">
       <SubType>UserControl</SubType>
     </Compile>
